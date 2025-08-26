@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OROGUN</title>
+  <style>
+    /* ===== NAVBAR STYLING ===== */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background-color: #1e3a8a; /* Dark Blue */
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+      z-index: 1000;
+    }
+
+    .navbar .logo {
+      color: #fff;
+      font-size: 22px;
+      font-weight: bold;
+      text-transform: uppercase;
+      text-decoration: none;
+    }
+
+    .navbar ul {
+      list-style: none;
+      display: flex;
+      justify-content: center; /* centers the nav links */
+      flex: 1; /* makes ul take space between logo and right side */
+      margin: 0;
+      padding: 0;
+    }
+
+    .navbar ul li {
+      margin: 0 20px;
+    }
+
+    .navbar ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 16px;
+      transition: color 0.3s ease;
+    }
+
+    .navbar ul li a:hover {
+      color: #facc15; /* Gold/Yellow hover */
+    }
+
+    /* Add padding-top so content isn’t hidden under fixed navbar */
+    body {
+      padding-top: 70px;
+    }
+    /* Resume Section */
+.resume {
+  padding: 80px 10%;
+  background: #f9f9f9;
+  font-family: Arial, sans-serif;
+}
+
+.resume-title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  color: #333;
+  font-weight: bold;
+}
+
+.resume-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.resume-left, 
+.resume-right {
+  width: 45%;
+}
+
+.resume-divider {
+  width: 2px;
+  background: #ccc;
+  margin: 0 20px;
+}
+
+.resume-item {
+  margin-bottom: 30px;
+}
+
+.resume-item h2 {
+  font-size: 1.4rem;
+  color: #222;
+  margin-bottom: 10px;
+  border-bottom: 2px solid #0077b6;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.resume-item p, 
+.resume-item ul {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.resume-item ul {
+  list-style: disc;
+  padding-left: 20px;
+}
+.footer {
+  background-color: darkblue; /* same as navbar color */
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 50px;
+  font-size: 0.9rem;
+}
+
+  </style>
+</head>
+<body>
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <a href="index.html" class="logo">OROGUN</a>
+    <ul>
+      <li><a href="./index.html">Home</a></li>
+      <li><a href="./about.html">About</a></li>
+      <li><a href="./resume.html">Resume</a></li>
+      <li><a href="./services.html">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <section class="resume">
+  <h1 class="resume-title">RESUMES</h1>
+
+  <div class="resume-container">
+    <!-- Left Side -->
+    <div class="resume-left">
+      <div class="resume-item">
+        <h2>Summary</h2>
+        <p>A brief introduction about yourself, your strengths, and your career goals.</p>
+      </div>
+
+      <div class="resume-item">
+        <h2>Education</h2>
+        <p><strong>B.Sc in Computer Science</strong> - Edwin Clark University (2020 - 2024)</p>
+        <p><strong>High School</strong> - Example School (2014 - 2020)</p>
+      </div>
+    </div>
+
+    <!-- Divider Line -->
+    <div class="resume-divider"></div>
+
+    <!-- Right Side -->
+    <div class="resume-right">
+      <div class="resume-item">
+        <h2>Professional Experience</h2>
+        <p><strong>Frontend Developer Intern</strong> - Eropeace Global Enterprise (2024)</p>
+        <ul>
+          <li>Developed and maintained responsive websites</li>
+          <li>Worked with HTML, CSS, and JavaScript</li>
+          <li>Collaborated with design and backend teams</li>
+        </ul>
+      </div>
+
+      <div class="resume-item">
+        <h2>Graphic Design Specialist</h2>
+        <p><strong>Freelance Designer</strong> (2022 - Present)</p>
+        <ul>
+          <li>Designed logos, flyers, and posters</li>
+          <li>Proficient in Photoshop and Illustrator</li>
+          <li>Delivered creative visual solutions for clients</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>&copy; 2025 Your Name. All Rights Reserved.</p>
+</footer>
+
+
+</body>
+</html>

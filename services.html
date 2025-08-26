@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services</title>
+  <link rel="stylesheet" href="services.css"> <!-- External CSS for services page -->
+  <style>
+    /* Navbar styling (same as other pages) */
+    nav {
+      background-color: darkblue;
+      padding: 15px 0;
+      text-align: center;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+    }
+    nav ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: inline-flex;
+    }
+    nav ul li {
+      margin: 0 15px;
+    }
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      font-size: 16px;
+      transition: color 0.3s;
+    }
+    nav ul li a:hover {
+      color: orange;
+    }
+
+    /* Push content down to avoid overlap with fixed navbar */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      padding-top: 80px;
+    }
+    .services-section {
+  padding: 60px 20px;
+  background-color: #f8f9fa;
+  text-align: center;
+}
+
+.services-title {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color:darkblue;
+}
+
+.services-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  max-width: 1100px;
+  margin: 0 auto;
+  cursor: pointer;
+}
+
+.service-box {
+  background: #fff;
+  border-radius: 10px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-box h3 {
+  color: #004080;
+  margin-bottom: 15px;
+}
+
+.service-box p {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.5;
+}
+
+.service-box:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: darkblue;
+  color: white;
+  margin-top: 40px;
+}
+
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <ul>
+      <li><a href="./index.html">HOME</a></li>
+      <li><a href="./resume.html">RESUME</a></li>
+      <li><a href="./services.html">SERVICES</a></li>
+      <li><a href="contact.html">CONTACT</a></li>
+    </ul>
+  </nav>
+
+  <!-- Services Section -->
+  <section class="services-section">
+    <h2 class="services-title">SERVICES</h2>
+    <div class="services-container">
+      <div class="service-box">
+        <h3>Web Development</h3>
+        <p>Building responsive and modern websites using the latest technologies.</p>
+      </div>
+      <div class="service-box">
+        <h3>UI/UX Design</h3>
+        <p>Designing user-friendly interfaces that ensure great user experiences.</p>
+      </div>
+      <div class="service-box">
+        <h3>Graphic Design</h3>
+        <p>Creative designs for branding, posters, and social media content.</p>
+      </div>
+      <div class="service-box">
+        <h3>SEO Optimization</h3>
+        <p>Improving website visibility on search engines for better reach.</p>
+      </div>
+      <div class="service-box">
+        <h3>WordPress Development</h3>
+        <p>Custom WordPress websites tailored to your business needs.</p>
+      </div>
+      <div class="service-box">
+        <h3>Consulting</h3>
+        <p>Guidance on digital strategies to grow your business online.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 OROGUN. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

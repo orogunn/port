@@ -1,0 +1,90 @@
+/* Navbar (same style as other pages) */
+.navbar {
+  background-color: #0b3d91; /* Dark blue */
+  padding: 15px 0;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+.navbar ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  margin: 0;
+  padding: 0;
+}
+.navbar ul li {
+  margin: 0 20px;
+}
+.navbar ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+.navbar ul li a.active,
+.navbar ul li a:hover {
+  color: lightgray;
+}
+
+/* Contact Section */
+.contact {
+  padding: 100px 50px 50px;
+  text-align: center;
+}
+.contact h1 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+}
+.contact-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+.contact-info {
+  text-align: left;
+}
+.contact-info p {
+  margin: 10px 0;
+  font-size: 1.1rem;
+}
+.map {
+  margin-top: 20px;
+}
+
+/* Contact Form */
+.contact-form {
+  background: #f9f9f9;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+.contact-form button {
+  background-color: #0b3d91;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+.contact-form button:hover {
+  background-color: #062c6b;
+}
+
+/* Footer */
+.footer {
+  background-color: #0b3d91;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 50px;
+}
